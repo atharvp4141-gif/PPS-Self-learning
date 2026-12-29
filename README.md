@@ -3,7 +3,7 @@ PPS Self-Learning Assignment
 /*
  * Assignment 1A - AI Coding Tutor: Syntax Error Debugging
  * Author  : Atharv Patil| Roll No: 106 | Branch: AI-ML (Div F)
- * Repo    : https://github.com/atharvp4141-ops/PPS-assignment
+ * Repo    : https://github.com/atharvp4141-gif/PPS-assignment
  *
  * Fixes applied (from buggy snippet):
  *   1. Added missing semicolon after variable declaration `int studentAge;`
